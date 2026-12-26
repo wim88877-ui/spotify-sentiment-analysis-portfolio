@@ -1,0 +1,13 @@
+metric_name,metric_value,segment_type,segment_value
+total_reviews,10000,All,All
+positive_rate,0.7531,All,All
+neutral_rate,0.0471,All,All
+negative_rate,0.1998,All,All
+average_rating,4.0594,All,All
+average_likes,3.0739,All,All
+date_min,2024-05-23 07:13:00,All,All
+date_max,2025-12-31 15:27:00,All,All
+total_reviews,1500,model_prediction,predicted_sentiment
+positive_rate,0.7733333333333333,model_prediction,predicted_sentiment
+neutral_rate,0.018,model_prediction,predicted_sentiment
+negative_rate,0.20866666666666667,model_prediction,predicted_sentiment

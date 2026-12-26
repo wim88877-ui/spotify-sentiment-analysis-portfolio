@@ -1,0 +1,217 @@
+Spotify App Review Sentiment Analysis - Sanity Check Report
+Total rows checked: 10000
+train: 7000 rows
+validation: 1500 rows
+test: 1500 rows
+
+================================================================================
+1. Duplicate cleaned_text Across Splits
+================================================================================
+train vs validation: 123 duplicated texts
+  - apik
+  - bagus banget aku suka
+  - lumayan bagus
+  - bagusss
+  - mantep
+  - bguss
+  - bagus sekali
+  - seruuuu
+  - bad
+  - bagus gacor
+train vs test: 143 duplicated texts
+  - mantapp
+  - apik
+  - lagunya keren keren
+  - tapi banyak iklan
+  - lumayan bagus
+  - manteppppp
+  - bagusss
+  - asyik
+  - bguss
+  - bagus sekali
+validation vs test: 65 duplicated texts
+  - best
+  - mantaap
+  - like
+  - spotify mantap
+  - apik
+  - keren
+  - mantap
+  - lagu nya bagus
+  - cool
+  - apk kikir
+
+================================================================================
+2. Sentiment Class Distribution
+================================================================================
+Overall:
+sentiment
+Positive    7531
+Neutral      471
+Negative    1998
+
+By split:
+sentiment   Positive  Neutral  Negative
+split                                  
+test            1129       71       300
+train           5272      330      1398
+validation      1130       70       300
+
+================================================================================
+3. Random Ulasan / review_text Samples by Sentiment
+================================================================================
+
+Positive: 7531 rows, showing 10 samples
+  - row_index=7813, split=validation: aplikasi yang sangat baik
+  - row_index=1368, split=train: aplikasi nya bagus sekali
+  - row_index=3563, split=train: Seneng banget
+  - row_index=3513, split=train: Mudah aksesnya
+  - row_index=5088, split=train: bagus pollll, jadi bikin semangatt kalau lgi kerjain tugass
+  - row_index=7884, split=validation: bagus banget dan mirip banget suara nya cocok buat lagi sedih atau bahagia dan juga dengrin waktu tidur ðð»ðð»
+  - row_index=5405, split=train: bagussssssss
+  - row_index=3535, split=train: admin kenapa premium duo nya di hapusð
+  - row_index=8067, split=validation: Sumpahhh bagusss banngettt banyak macam lagu lagiiiii,emang keren sih spotify
+  - row_index=6295, split=train: bagus
+
+Neutral: 471 rows, showing 10 samples
+  - row_index=1315, split=train: Premium per bulan kemahalan.
+  - row_index=1737, split=train: Apk nya baguss,tapi tolong sediain untuk bisa mendonload lahu nya biar ga ada kuota tapi kita bisa tetep dengerin kalo gada kuota aku biasanya selalu dengerin di saluran dan tolong kurangi iklan nya.
+  - row_index=982, split=train: banyak iklan
+  - row_index=9481, split=test: tapi banyak iklan
+  - row_index=8940, split=test: iklan poc*ngâ ï¸
+  - row_index=4767, split=train: Podcast lentera malam ga bisa di dengerin
+  - row_index=4404, split=train: Spotify tibaÂ² suka ada notif download itu apa sih ga jelas banget, uninstal juga lmaÂ²
+  - row_index=345, split=train: Bagus sii tapi klo internet nya udah abis yahh udah ngak dapat dengar lagu lgi dong kan jadi sedih, tolong yahh ð
+  - row_index=7490, split=validation: 3 saja dulu
+  - row_index=1682, split=train: Gila Lengkap Bangat Koleksi Musik di aplikasi ini terus Juga Banyak Artinya Pula Dan keren-keren lah pokonya good, Tapi Yang Menurut Saya ( Tolong Kurangi Harga Premiumnya Karna Menurut Saya Itu Terlalu Mahal ) sekian dari saya. Terimakasiið
+
+Negative: 1998 rows, showing 10 samples
+  - row_index=1381, split=train: Burik
+  - row_index=1809, split=train: BOIKOT!!
+  - row_index=1571, split=train: yang mod kenapa tidak bisa
+  - row_index=2966, split=train: eeee untuk Spotify kedepannya kira" lagii yaa kalo ada wrapped 2026, masa saya punya teman umur 19, ini di Spotify selera lagu dia 36 tahun kan ga adil tua bangettt ituð«µð­
+  - row_index=6435, split=train: makin mengiklan aplikasi ini di tv,makin susah di gunakan. sorry aku uninstal ya
+  - row_index=6418, split=train: banyak iklan
+  - row_index=2140, split=train: Untuk iklan yang sering muncul, saya nggak permasalahkan. Saya kasi 1 bintang karena shuffle nya tidak bisa di nonaktifkan kecuali premium. Jadinya saya lebih memilih yang mod apk
+  - row_index=9942, split=test: gk bisa dengar di latar belakang tolol
+  - row_index=328, split=train: Si paling premium apk iklan bukan apk music yang gw hafal bukan music nya tapi iklan nya
+  - row_index=8029, split=validation: Jd pelit banget njir, gw pke dr 2018, slama ini menikmati aja walaupun tetep di shuffle lagunya, iklan jg gw nikmati, eh skarang malah gk bs play sama sekali, gw doain bangkrut kalo pelit kek gini!!
+
+================================================================================
+4. Text Length Distribution
+================================================================================
+Text column used: cleaned_text
+
+Word count distribution:
+count    10000.000000
+mean         7.739300
+std         10.537079
+min          1.000000
+10%          1.000000
+25%          2.000000
+50%          4.000000
+75%          9.000000
+90%         19.000000
+95%         28.000000
+99%         54.000000
+max        106.000000
+
+Character count distribution:
+count    10000.000000
+mean        45.226700
+std         62.252069
+min          1.000000
+10%          5.000000
+25%          9.000000
+50%         23.000000
+75%         54.000000
+90%        111.000000
+95%        164.000000
+99%        318.030000
+max        603.000000
+
+Word count by sentiment:
+            count       mean        std  min  25%  50%   75%    max
+sentiment                                                          
+Negative   1998.0  14.137638  15.059042  1.0  4.0  9.0  18.0  106.0
+Neutral     471.0  13.997877  13.475825  1.0  4.0  9.0  20.0   87.0
+Positive   7531.0   5.650378   7.634256  1.0  1.0  3.0   7.0   98.0
+
+================================================================================
+5. Rating and Sentiment Relationship
+================================================================================
+Rating summary by sentiment:
+            count      mean       std  min  25%  50%  75%  max
+sentiment                                                     
+Negative   1998.0  1.176176  0.381065  1.0  1.0  1.0  1.0  2.0
+Neutral     471.0  3.000000  0.000000  3.0  3.0  3.0  3.0  3.0
+Positive   7531.0  4.890586  0.312179  4.0  5.0  5.0  5.0  5.0
+
+Rating count table by sentiment:
+sentiment  Positive  Neutral  Negative
+Rating                                
+1                 0        0      1646
+2                 0        0       352
+3                 0      471         0
+4               824        0         0
+5              6707        0         0
+
+================================================================================
+6. Versi App Missing Ratio
+================================================================================
+Missing or Unknown count: 2737
+Missing or Unknown ratio: 27.37%
+
+Top app versions:
+Versi App
+Unknown        2737
+9.0.2.459       311
+8.9.52.552      203
+8.9.76.538      176
+8.9.86.551      176
+9.0.34.593      175
+9.0.50.416      142
+9.0.68.632      136
+9.0.90.1229     133
+9.0.94.274      131
+9.0.32.624      124
+9.0.22.543      123
+8.9.68.456      122
+9.0.18.604      118
+8.9.42.575      116
+8.9.60.560      115
+9.0.54.518      112
+8.9.78.513      108
+9.0.36.697      108
+9.0.74.1121     105
+
+================================================================================
+7. Tanggal Date Range
+================================================================================
+Valid parsed dates: 10000
+Invalid parsed dates: 0
+Minimum date: 2024-05-23 07:13:00
+Maximum date: 2025-12-31 15:27:00
+
+Review count by year_month:
+Tanggal
+2024-05    241
+2024-06    608
+2024-07    568
+2024-08    472
+2024-09    455
+2024-10    464
+2024-11    446
+2024-12    620
+2025-01    603
+2025-02    473
+2025-03    574
+2025-04    585
+2025-05    549
+2025-06    554
+2025-07    480
+2025-08    359
+2025-09    483
+2025-10    426
+2025-11    486
+2025-12    554

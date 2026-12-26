@@ -1,0 +1,37 @@
+model_name,split,true_sentiment,predicted_sentiment,count,percentage
+TF-IDF + Logistic Regression,validation,Positive,Positive,1061,0.7073333333333334
+TF-IDF + Logistic Regression,validation,Positive,Neutral,19,0.0126666666666666
+TF-IDF + Logistic Regression,validation,Positive,Negative,50,0.0333333333333333
+TF-IDF + Logistic Regression,validation,Neutral,Positive,26,0.0173333333333333
+TF-IDF + Logistic Regression,validation,Neutral,Neutral,6,0.004
+TF-IDF + Logistic Regression,validation,Neutral,Negative,38,0.0253333333333333
+TF-IDF + Logistic Regression,validation,Negative,Positive,66,0.044
+TF-IDF + Logistic Regression,validation,Negative,Neutral,13,0.0086666666666666
+TF-IDF + Logistic Regression,validation,Negative,Negative,221,0.1473333333333333
+TF-IDF + Logistic Regression,test,Positive,Positive,1073,0.7153333333333334
+TF-IDF + Logistic Regression,test,Positive,Neutral,13,0.0086666666666666
+TF-IDF + Logistic Regression,test,Positive,Negative,43,0.0286666666666666
+TF-IDF + Logistic Regression,test,Neutral,Positive,27,0.018
+TF-IDF + Logistic Regression,test,Neutral,Neutral,4,0.0026666666666666
+TF-IDF + Logistic Regression,test,Neutral,Negative,40,0.0266666666666666
+TF-IDF + Logistic Regression,test,Negative,Positive,60,0.04
+TF-IDF + Logistic Regression,test,Negative,Neutral,10,0.0066666666666666
+TF-IDF + Logistic Regression,test,Negative,Negative,230,0.1533333333333333
+Embedding + BiLSTM,validation,Positive,Positive,922,0.6146666666666667
+Embedding + BiLSTM,validation,Positive,Neutral,150,0.1
+Embedding + BiLSTM,validation,Positive,Negative,58,0.03866666666666667
+Embedding + BiLSTM,validation,Neutral,Positive,19,0.012666666666666666
+Embedding + BiLSTM,validation,Neutral,Neutral,19,0.012666666666666666
+Embedding + BiLSTM,validation,Neutral,Negative,32,0.021333333333333333
+Embedding + BiLSTM,validation,Negative,Positive,30,0.02
+Embedding + BiLSTM,validation,Negative,Neutral,57,0.038
+Embedding + BiLSTM,validation,Negative,Negative,213,0.142
+Embedding + BiLSTM,test,Positive,Positive,947,0.6313333333333333
+Embedding + BiLSTM,test,Positive,Neutral,113,0.07533333333333334
+Embedding + BiLSTM,test,Positive,Negative,69,0.046
+Embedding + BiLSTM,test,Neutral,Positive,18,0.012
+Embedding + BiLSTM,test,Neutral,Neutral,14,0.009333333333333334
+Embedding + BiLSTM,test,Neutral,Negative,39,0.026
+Embedding + BiLSTM,test,Negative,Positive,29,0.019333333333333334
+Embedding + BiLSTM,test,Negative,Neutral,52,0.034666666666666665
+Embedding + BiLSTM,test,Negative,Negative,219,0.146
